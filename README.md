@@ -183,3 +183,6 @@ cdk destroy
 - [AWS CDK Python Developer Guide](https://docs.aws.amazon.com/cdk/v2/guide/work-with-cdk-python.html)
 - [Amazon Cognito Developer Guide](https://docs.aws.amazon.com/cognito/latest/developerguide/)
 - [AWS CDK Cognito Construct Library](https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_cognito.html)
+
+## 残課題
+環境ごとの切り分けの話
